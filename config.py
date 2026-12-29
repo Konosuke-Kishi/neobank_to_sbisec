@@ -3,20 +3,14 @@
 # ======================================================
 CONFIG = {
     # 使用するブラウザの種類
-    'useBrowser': 'Chrome', # "Chrome" or "Firefox"
+    'useBrowser': 'Firefox',
     # ヘッドレスブラウザを使用するかどうか
     'useHeadlessBrowser': False, # True or False
     # ページ要素が見つかるまでの待機時間（秒）
     'elementWaitTime': 20,
     # デバイス認証の完了を待機する時間（秒）
     'deviceAuthWaitTime': 60,
-    # Chromeユーザプロファイルの格納先パス（必須）
-    'chromeUserDataDir': '/Users/<Macのユーザ名>/Library/Application Support/Google/Chrome/Selenium', #左記はMacの例
-    # Firefoxユーザプロファイルの格納先パス（必須）
-    'firefoxUserDataDir': '/Users/<Macのユーザ名>/Library/Application Support/Firefox/Profiles/xxxxxxxx.プロファイル 1', #左記はMacの例
     # SBI証券情報（必須）
-    'sbisecUserName': '<SBI証券のユーザ名(ログインID)>', #例：123-4567890(支店番号3桁＋口座番号7桁)
-    'sbisecPassword': '<SBI証券のログインパスワード>',
     'sbisecTranPassword': '<SBI証券の取引パスワード>',
     'sbisecAmountOfMoney': 10000, #入金金額
     # NEOBANK認証情報（必須）
@@ -34,5 +28,10 @@ CONFIG = {
     'xpath_commit_tran': '/html/body/app/div/ng-component/div/main/ng-component/section[2]/div/ul/li/nb-button/a',
     'xpath_login_button': '/html/body/app/div/ng-component/div/main/ng-component/form/div/section/ul/li[1]/a',
     'xpath_auth_button': '/html/body/div[2]/div[2]/div/mat-dialog-container/wplauthcommon/div/section/form/div/ul/li/button',
-    'xpath_close_button': '/html/body/table/tbody/tr[2]/td/div/form/input'
+    'xpath_close_button': '/html/body/table/tbody/tr[2]/td/div/form/input',
+    # SBI証券のパスキー関連設定
+    'sbisecPasskeyFile': 'sbisec_passkey.json',
+    'sbisecPasskeyLoginSelector': 'pk-btn',
+    'sbisecPasskeyLoginUrl': 'https://login.sbisec.co.jp/login/entry',
+    'sbisecPasskeySuccessPath': '/ETGate/'
 }
