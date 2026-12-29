@@ -8,8 +8,6 @@ CONFIG = {
     'useHeadlessBrowser': False, # True or False
     # ページ要素が見つかるまでの待機時間（秒）
     'elementWaitTime': 20,
-    # デバイス認証の完了を待機する時間（秒）
-    'deviceAuthWaitTime': 60,
     # SBI証券情報（必須）
     'sbisecTranPassword': '<SBI証券の取引パスワード>',
     'sbisecAmountOfMoney': 10000, #入金金額

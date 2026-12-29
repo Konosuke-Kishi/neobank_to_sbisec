@@ -18,10 +18,6 @@ import time
 USE_BROWSER = CONFIG['useBrowser']
 # ヘッドレスブラウザを使用するかどうか
 USE_HEADLESS_BROWSER = CONFIG['useHeadlessBrowser']
-# Chromeユーザプロファイルの格納先パス
-CHROME_USER_DATA_DIR = CONFIG['chromeUserDataDir']
-# Firefoxユーザプロファイルの格納先パス
-FIREFOX_USER_DATA_DIR = CONFIG['firefoxUserDataDir']
 # SBI証券情報
 SBI_SEC_TRAN_PWD = CONFIG['sbisecTranPassword']
 SBI_SEC_MONEYAMT = CONFIG['sbisecAmountOfMoney']

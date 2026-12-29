@@ -198,7 +198,7 @@ def register(path, login_url):
 # メイン処理
 # ======================================================
 def main():
-    from config_edit import CONFIG as config
+    from config import CONFIG as config
 
     parser = argparse.ArgumentParser(description="SBI証券パスキー登録・ログイン検証")
     parser.add_argument("command", choices=("register", "verify"))
